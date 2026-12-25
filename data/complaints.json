@@ -12521,11 +12521,15 @@
     ]
   },
   "2026-12-25": {
-    "daily_count": 501,
+    "daily_count": 8658,
     "snapshots": [
       {
         "time": "02:05",
         "count": 501
+      },
+      {
+        "time": "09:49",
+        "count": 8658
       }
     ]
   }
